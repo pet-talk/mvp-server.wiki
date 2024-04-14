@@ -1,7 +1,7 @@
 # Petalk-Wiki
 
 <details>
-<summary>기획 의도</summary>
+<summary>기획 의도와 과정</summary>
 <div markdown = "1">
 
 - [[문제와 가설 수립 | 문제와 가설 수립]] 
